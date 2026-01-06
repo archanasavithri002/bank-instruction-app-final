@@ -1,0 +1,89 @@
+[
+  {
+    "id": "pan",
+    "title": "Apply PAN Card",
+    "about": "PAN (Permanent Account Number) is a unique identifier for individuals in India for financial and tax purposes.",
+    "why": "PAN is required for opening bank accounts, filing income tax, and other financial transactions.",
+    "documents": ["Aadhaar Card", "Mobile number linked with Aadhaar"],
+    "steps": [
+      "Open the official Income Tax e-filing website: https://www.incometax.gov.in",
+      "Click on 'Apply for PAN' under the PAN section",
+      "Select 'Individual' category",
+      "Enter your Aadhaar number and verify details",
+      "OTP will be sent to your registered mobile number; enter OTP",
+      "Fill remaining personal and address details",
+      "Submit the application",
+      "Download acknowledgment for tracking status"
+    ],
+    "link": "https://www.incometax.gov.in"
+  },
+  {
+    "id": "bank",
+    "title": "Open Bank Account",
+    "about": "A bank account is used to safely store and manage money online and offline.",
+    "why": "Required to receive salary, scholarships, online payments, and perform safe financial transactions.",
+    "documents": ["Aadhaar Card", "PAN Card", "Mobile number linked with Aadhaar"],
+    "steps": [
+      "Visit the official bank website (e.g., SBI: https://www.onlinesbi.sbi)",
+      "Click on 'Open an Account' or 'Savings Account'",
+      "Choose account type (Savings/Current)",
+      "Fill your personal information and contact details",
+      "Upload required documents (Aadhaar, PAN, etc.)",
+      "Read terms and conditions and submit application",
+      "Verify your mobile number via OTP",
+      "Download acknowledgment for future reference"
+    ],
+    "link": "https://www.onlinesbi.sbi"
+  },
+  {
+    "id": "atm",
+    "title": "Apply ATM / Debit Card",
+    "about": "ATM/Debit card allows you to withdraw cash, make payments, and use online banking.",
+    "why": "Required for secure access to your bank account and online/offline transactions.",
+    "documents": ["Bank account details", "Aadhaar Card", "PAN Card"],
+    "steps": [
+      "Log in to your bank's official online portal",
+      "Navigate to 'Cards' or 'Apply Debit Card'",
+      "Select the type of card you want",
+      "Verify your bank account details",
+      "Provide address for delivery",
+      "Submit request and note reference number",
+      "Wait for card delivery",
+      "Activate card via net banking or ATM"
+    ],
+    "link": "https://www.onlinesbi.sbi"
+  },
+  {
+    "id": "aadhaar_pan",
+    "title": "Link Aadhaar with PAN",
+    "about": "Linking Aadhaar with PAN is mandatory for filing income tax and avoiding penalties.",
+    "why": "To verify identity and avoid PAN deactivation.",
+    "documents": ["PAN Card", "Aadhaar Card"],
+    "steps": [
+      "Go to official e-Filing website: https://www.incometax.gov.in",
+      "Click on 'Link Aadhaar'",
+      "Enter PAN number, Aadhaar number, and name as per Aadhaar",
+      "Verify captcha",
+      "Click 'Link Aadhaar'",
+      "Confirmation message will appear if linking is successful"
+    ],
+    "link": "https://www.incometax.gov.in"
+  },
+  {
+    "id": "mobile_aadhaar",
+    "title": "Link Mobile Number with Aadhaar",
+    "about": "Your mobile number must be linked with Aadhaar to receive OTPs for various services.",
+    "why": "OTP is required for PAN, bank accounts, and other official services.",
+    "documents": ["Aadhaar Card", "Mobile number"],
+    "steps": [
+      "Visit the official UIDAI website: https://resident.uidai.gov.in",
+      "Click on 'Update Aadhaar' → 'Update Mobile Number'",
+      "Enter your Aadhaar number and captcha",
+      "Receive OTP on registered mobile",
+      "Enter OTP to verify identity",
+      "Update new mobile number in Aadhaar",
+      "Confirmation message will appear after successful update"
+    ],
+    "link": "https://resident.uidai.gov.in"
+  }
+]
